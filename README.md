@@ -33,5 +33,6 @@ Run the upgrade tool included in the new package:
 
 macOS：Update_Existing_AO3_Stats.command
 Windows：Update_Existing_AO3_Stats.bat
+
 选择原来的程序文件夹，升级完成后重新启动。Windows 双击 Install_AO3_Stats.bat。Mac 双击 Install_AO3_Stats.command。
 Select your existing program folder, then restart the tool once the upgrade is complete. On Windows, double-click Install_AO3_Stats.bat. On macOS, double-click Install_AO3_Stats.command.
