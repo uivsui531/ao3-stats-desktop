@@ -3,8 +3,8 @@ AO3 作者与作品统计工具，支持多AO3账号切换、Chrome 扩展采集
 
 ## 下载与安装 / Download and Installation
 
-下载 Assets 中的 AO3_Stats_v1_3_2_Full_Install.zip。
-Download AO3_Stats_v1_3_2_Full_Install.zip from the Assets section.
+下载 Assets 中的 AO3_Stats_vX_X_X_Full_Install.zip。
+Download AO3_Stats_vX_X_X_Full_Install.zip from the Assets section.
 
 完整解压整个压缩包。
 Extract all files from the ZIP archive.
@@ -17,6 +17,7 @@ On macOS, double-click Install_AO3_Stats.command.
 
 按首次打开的指引安装和连接 Chrome 扩展。（若只想手动上传 AO3 的统计页面 HTML，无需安装 Chrome 扩展）
 Follow the instructions shown on first launch to install and connect the Chrome extension. (The extension is optional if you only want to upload saved AO3 Statistics HTML files manually.)
+
 ## 老用户升级 / Upgrading from an Earlier Version
 
 在旧程序中导出 JSON 备份。
